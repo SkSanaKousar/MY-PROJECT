@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  overflow: hidden;
+}
+
+.logo-text {
+  background: linear-gradient(90deg, #00f3ff, #ff00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.playlist-item {
+  border-left: 3px solid transparent;
+}
+
+.playlist-item.active {
+  background: rgba(0, 243, 255, 0.05);
+  border-left: 3px solid #00f3ff;
+}
+
+.game-viewport {
+  background: radial-gradient(circle at center, #111 0%, #050505 100%);
+}
+
+.score-font {
+  font-family: 'Courier New', monospace;
+  color: #00f3ff;
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.4);
+}
+
+.snake-head {
+  background: #00f3ff;
+  box-shadow: 0 0 8px #00f3ff;
+}
+
+.snake-body {
+  background: rgba(0, 243, 255, 0.6);
+}
+
+.food {
+  background: #ff00ff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #ff00ff;
+}
+
+.progress-inner {
+  background: #00f3ff;
+  box-shadow: 0 0 10px #00f3ff;
+}
+
